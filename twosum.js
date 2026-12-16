@@ -21,7 +21,7 @@ const map = new Map();
 for (let i = 0; i < arr.length; i++) {
     let val = target - arr[i]
 
-    if (map.has(val)){
+    if (map.has(val)) {
         console.log(map.get(val), i);
         return;
     }
