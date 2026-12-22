@@ -1,14 +1,14 @@
-const  nums = [3,0,2]
+const nums = [3, 0, 2];
 const length = nums.length;
 
-    const expectedSum = (length * (length + 1)) / 2;
-    let actualSum = 0;
+const expectedSum = (length * (length + 1)) / 2;
+let actualSum = 0;
 
-    for (let i = 0; i < nums.length; i++) {
-        actualSum += nums[i];
-    }
+for (let i = 0; i < nums.length; i++) {
+  actualSum += nums[i];
+}
 
-    console.log(expectedSum - actualSum);
+console.log(expectedSum - actualSum);
 
 // const nums = [0,1]
 
